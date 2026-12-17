@@ -1,0 +1,5 @@
+payment_id;campaign_id;paid;refund;variable
+P01;C01;12000;1000;3000
+P02;C01;5000;0;1500
+P03;C02;7200;200;2500
+P04;C02;2000;2000;0

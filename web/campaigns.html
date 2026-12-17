@@ -1,0 +1,70 @@
+<div class="kc24 ym-hide-content" data-private-calculation>
+  <p class="kc-lead">Сколько остаётся с рубля рекламы после возвратов, переменных расходов и работы команды? Сравните кампании за один период.</p>
+  <div class="kc-bar">
+    <strong data-k="mode" role="status">Учебный пример</strong>
+    <div class="kc-actions">
+      <button type="button" data-k="demo">Загрузить пример</button>
+      <button type="button" data-k="clear">Очистить</button>
+    </div>
+  </div>
+  <div data-k="summary" class="kc-summary" hidden>
+    <div class="kc-total"><h2 data-k="headline" tabindex="-1">Остаток после маркетинга</h2>
+      <strong data-k="sum"></strong><p>После вычета расходов на рекламу и команду, до прочих постоянных затрат.</p></div>
+    <div class="kc-compare"><h3 data-k="compareTitle">По кампаниям</h3><div data-k="compare"></div>
+      <button type="button" data-k="details">Показать подробности ↓</button></div>
+  </div>
+  <div class="kc-info">
+    <p>Используйте только условные коды. Не вставляйте контакты или имена. Расчёт выполняется в этой вкладке.</p>
+    <details><summary>Как собрать данные за один период</summary>
+      <ol>
+        <li>Выберите даты, когда пришли целевые обращения. Удалите дубли и спам. Возьмите расходы на привлечение этой группы, включая долю команды и сервисов.</li>
+        <li>Отсчитайте одинаковое число дней от каждой заявки, включая первый. Включите оплаты и возвраты в этом окне. Более поздние возвраты здесь не видны.</li>
+        <li>Отнесите каждую оплату к одной кампании по общему правилу. Если источник неизвестен, оставьте код кампании в оплате пустым. При частичных оплатах не повторяйте полную себестоимость заказа.</li>
+        <li>Записывайте рубли без пробелов, до двух знаков после запятой. Для кодов подойдут латинские буквы, цифры, дефис и нижнее подчёркивание. Начните с буквы или цифры. Регистр важен.</li>
+      </ol>
+      <p>Принимаются таблицы CSV или TSV в UTF-8 с заголовком из шаблона. До 10 000 строк данных и 1 500 000 байт в каждой. Загрузите файл или вставьте таблицу в любую ячейку.</p>
+    </details>
+  </div>
+  <section class="kc-block"><h2>Период сравнения</h2>
+    <div class="kc-dates">
+      <label>Заявки с<input type="date" data-k="cohortFrom" min="2000-01-01" max="2099-12-31" required></label>
+      <label>Заявки по<input type="date" data-k="cohortTo" min="2000-01-01" max="2099-12-31" required></label>
+      <label>Дней на оплату<input type="number" data-k="windowDays" required min="1" max="366" step="1" inputmode="numeric"></label>
+      <label>Данные полны по<input type="date" data-k="cutoff" min="2000-01-01" max="2099-12-31" required></label>
+    </div>
+    <p class="kc-muted" data-k="window"></p>
+  </section>
+  <section class="kc-block" data-k="costs">
+    <h2>1. Расходы по кампаниям</h2>
+    <p>Одна строка на кампанию. Общие расходы без привязки укажите отдельной строкой с кодом UNALLOCATED и нулём заявок.</p>
+  </section>
+  <section class="kc-block" data-k="payments">
+    <h2>2. Оплаты и возвраты</h2>
+    <p>Одна строка на операцию. Укажите сумму до возврата. В переменные расходы включите, например, закупку товара и доставку за счёт продавца.</p>
+    <label class="kc-check"><input type="checkbox" data-k="none">Оплат за период не было</label>
+  </section>
+  <section class="kc-block">
+    <h2>3. Проверка перед сравнением</h2>
+    <p>В таблицах нет дат операций. Проверьте срок и полноту данных самостоятельно. Без подтверждения мы покажем суммы без рейтинга.</p>
+    <label class="kc-check"><input type="checkbox" data-k="comparable">Период, валюта и правила учёта расходов, налогов, оплат и возвратов совпадают.</label>
+    <label class="kc-check"><input type="checkbox" data-k="coverageConfirmed">Все расходы, оплаты, возвраты и переменные затраты за выбранный срок учтены.</label>
+    <div class="kc-actions"><button type="button" class="kc-primary" data-k="run">Сравнить кампании</button>
+      <button type="button" data-k="export" disabled>Скачать результат CSV</button></div>
+    <p data-k="success" role="status" class="kc-muted"></p>
+  </section>
+  <div data-k="error" class="kc-error" role="alert" tabindex="-1" hidden></div>
+  <section class="kc-block" data-k="report" hidden>
+    <h2 tabindex="-1" data-k="detailTitle">Результат сравнения</h2>
+    <p data-k="note"></p>
+    <div data-k="metrics" class="kc-metrics"></div>
+    <div data-k="reasons" class="kc-alert"></div>
+    <div data-k="table"></div>
+    <div data-k="unlinked"></div>
+    <ul data-k="tips"></ul>
+    <details><summary>Как проверить результат</summary>
+      <p>Из оплат вычитаем возвраты и переменные расходы. Из полученной суммы вычитаем размещение и команду. Делим этот остаток на стоимость размещения. Цена заявки равна расходам на размещение, делённым на число целевых обращений.</p>
+      <p>Доля кампаний с оплатами учитывает хотя бы одну операцию, даже если деньги вернули полностью. Она не показывает, насколько точно определён источник продажи. При нулевых расходах на размещение нельзя посчитать остаток на рубль рекламы. При нуле заявок нельзя посчитать цену заявки.</p>
+    </details>
+  </section>
+  <noscript>Для сравнения включите JavaScript в браузере.</noscript>
+</div>

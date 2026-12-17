@@ -1,0 +1,7 @@
+﻿"Номер ответа";"Компания";"Ссылка"
+"1";"Светлый дом";"https://catalog.example/svet"
+"2";"Светлый дом";"-"
+"3";"Бук";"https://reviews.example/buk"
+"3";"Бук";"https://reviews.example/review/7"
+"4";"Бук";"https://reviews.example/buk"
+"4";"Бук";"https://catalog.example/buk"

@@ -1,0 +1,27 @@
+{
+  "headline": "Доля ответов с упоминанием бренда, %",
+  "value": 67,
+  "linksPct": 33,
+  "picksPct": 33,
+  "total": 3,
+  "signals": [
+    {
+      "engine": "Алиса AI",
+      "mention": true,
+      "link": true,
+      "pick": true
+    },
+    {
+      "engine": "ChatGPT",
+      "mention": true,
+      "link": false,
+      "pick": false
+    },
+    {
+      "engine": "Perplexity",
+      "mention": false,
+      "link": false,
+      "pick": false
+    }
+  ]
+}

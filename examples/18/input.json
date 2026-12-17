@@ -1,0 +1,6 @@
+{
+  "base": "https://mebel.example",
+  "limit": 1,
+  "old": "/stul\n/stol\n/kreslo\n/divan",
+  "rows": "/stul;/catalog/stul\n/stol;/mebel/stol\n/mebel/stol;/catalog/stol\n/kreslo;/chair\n/chair;/kreslo"
+}

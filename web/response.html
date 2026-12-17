@@ -1,0 +1,77 @@
+<div class="kc25 ym-hide-content" data-private-calculation>
+  <p class="kc-lead">Сколько клиентов получили ответ вовремя? Проверьте очередь по каналам и часам. Автоматическое «Мы получили вашу заявку» не остановит отсчёт.</p>
+  <div class="kc-bar">
+    <strong data-k="mode" role="status">Учебный пример</strong>
+    <div class="kc-actions">
+      <button type="button" data-k="demo">Загрузить пример</button>
+      <button type="button" data-k="clear">Очистить</button>
+    </div>
+  </div>
+  <div data-k="summary" class="kc-summary" hidden>
+    <div class="kc-total"><h2 data-k="headline" tabindex="-1">Ответили в срок</h2>
+      <strong data-k="sum"></strong><p data-k="basis"></p></div>
+    <div class="kc-compare"><h3 data-k="compareTitle">Что с очередью</h3><div data-k="compare"></div>
+      <button type="button" data-k="details">Показать подробности ↓</button></div>
+  </div>
+  <div class="kc-info">
+    <p>Расчёт остаётся в этой вкладке. Используйте условные коды без имён, контактов и текста переписки.</p>
+    <details><summary>Как подготовить выгрузку из CRM</summary>
+      <ol>
+        <li>Оставьте одну строку на обращение. Для ответа возьмите первое сообщение сотрудника по существу вопроса. Смена статуса и назначение ответственного не подходят.</li>
+        <li>Если вы не можете отличить бота от человека, сначала проверьте авторов сообщений в CRM. Пустая ячейка означает, что ответа нет.</li>
+        <li>Используйте коды из латинских букв, цифр, дефиса и нижнего подчёркивания. Начните с буквы или цифры. Регистр важен.</li>
+        <li>Запишите время с секундами и смещением, например 2026-12-14T09:05:00+03:00. Возьмите заявки за последние 366 суток до среза. Для другого графика или часового пояса сделайте отдельный расчёт. Переход на летнее или зимнее время внутри одного ожидания не поддерживается.</li>
+      </ol>
+      <p>Скачайте шаблон соответствующей таблицы. Подойдут CSV и TSV в UTF-8 с заголовком, до 10 000 строк данных и 1 500 000 байт на файл. Можно вставить всю таблицу в ячейку.</p>
+    </details>
+  </div>
+  <section class="kc-block"><h2>Как считать ожидание</h2>
+    <div class="kc-dates">
+      <label>Режим<select data-k="method"><option value="work">По графику</option><option value="calendar">Без графика</option></select></label>
+      <label>Смещение от UTC<input type="text" data-k="utcOffset" required maxlength="6" placeholder="+03:00"></label>
+      <label>Срез по местному времени<input type="datetime-local" data-k="cutoff" step="1" min="2000-01-01T00:00" max="2099-12-31T23:59:59" required></label>
+      <label>Срок в минутах<input type="number" data-k="targetMinutes" required min="1" max="1440" step="1" inputmode="numeric"></label>
+    </div>
+    <p class="kc-muted" data-k="window"></p>
+  </section>
+  <section class="kc-block" data-k="leads">
+    <h2>1. Обращения клиентов</h2>
+    <p>Первая дата обязательна. Оставьте поле ответа пустым, если клиент ещё ждёт. Автоответ укажите отдельно.</p>
+    <p class="kc-muted">При ручном вводе можно написать 2026-12-14 09:05. Секунды и смещение из настроек добавятся при расчёте.</p>
+  </section>
+  <section class="kc-block" data-k="hours">
+    <h2>2. Рабочее время</h2>
+    <p>Понедельник обозначьте цифрой 1, воскресенье — 7. Перерыв или смену через полночь запишите двумя строками. Для конца дня подходит 24:00.</p>
+    <details><summary>Как учесть выходные и особые смены</summary>
+      <p>День без смен считается выходным. Конкретная дата заменяет все обычные смены этого дня. Для выходного в будни впишите дату, например 2026-12-14, и поставьте по одному дефису в оба поля времени. Для дежурства в субботу укажите дату и часы работы.</p>
+    </details>
+    <p data-k="schedule" class="kc-muted"></p>
+  </section>
+  <section class="kc-block">
+    <h2>Перед расчётом</h2>
+    <label class="kc-check"><input type="checkbox" data-k="human">В столбце ответа сотрудника нет автоответов и смен статуса.</label>
+    <label class="kc-check" data-k="scheduleLabel"><input type="checkbox" data-k="confirmed">Я учёл праздники, переносы, перерывы и дежурства.</label>
+    <div class="kc-actions"><button type="button" class="kc-primary" data-k="run">Проверить сроки</button>
+      <button type="button" data-k="export" disabled>Скачать результат CSV</button></div>
+    <p data-k="success" role="status" class="kc-muted"></p>
+  </section>
+  <div data-k="error" class="kc-error" role="alert" tabindex="-1" hidden></div>
+  <section class="kc-block" data-k="report" hidden>
+    <h2 tabindex="-1" data-k="detailTitle">Ожидание первого ответа</h2>
+    <p data-k="note"></p>
+    <div data-k="metrics" class="kc-metrics"></div>
+    <div data-k="reasons" class="kc-alert"></div>
+    <div class="kc-actions" role="group" aria-label="Детализация">
+      <button type="button" data-view="channels">Каналы</button>
+      <button type="button" data-view="hours">Часы поступления</button>
+      <button type="button" data-view="rows">Заявки</button>
+    </div>
+    <div data-k="table" aria-live="polite"></div>
+    <ul data-k="tips"></ul>
+    <details><summary>Как проверить результат</summary>
+      <p data-k="rule">От момента поступления до ответа или среза считаем только рабочие секунды. Ответ ровно в срок засчитываем. Открытое обращение ровно на границе пока исключаем из доли. На следующей секунде рабочего времени оно попадёт в просрочку.</p>
+      <p>Медиана делит ответы на две равные части. Для 90-го процентиля сортируем время ответов от меньшего к большему и берём позицию 0,9 × число ответов с округлением вверх. Открытые заявки в оба показателя не входят.</p>
+    </details>
+  </section>
+  <noscript>Для расчёта включите JavaScript в браузере.</noscript>
+</div>

@@ -1,0 +1,31 @@
+{
+  "closedThrough": "2026-12-13",
+  "before": {
+    "source": "gsc",
+    "filterKey": "WEB-ALL",
+    "origin": "https://shop.example",
+    "timeZone": "report",
+    "complete": true,
+    "absentIsZero": true,
+    "rows": 7,
+    "from": "2026-11-30",
+    "to": "2026-12-06",
+    "clicks": 1000,
+    "impressions": 10000
+  },
+  "after": {
+    "source": "gsc",
+    "filterKey": "WEB-ALL",
+    "origin": "https://shop.example",
+    "timeZone": "report",
+    "complete": true,
+    "absentIsZero": true,
+    "rows": 7,
+    "from": "2026-12-07",
+    "to": "2026-12-13",
+    "clicks": 700,
+    "impressions": 9500
+  },
+  "beforeRows": "url;clicks;impressions\nhttps://shop.example/a;400;4000\nhttps://shop.example/b;220;2200\nhttps://shop.example/c;130;1300\nhttps://shop.example/d;100;1000\nhttps://shop.example/e;50;500\nhttps://shop.example/f;80;800\nhttps://shop.example/h;20;200\n",
+  "afterRows": "url;clicks;impressions\nhttps://shop.example/a;200;3200\nhttps://shop.example/b;120;1500\nhttps://shop.example/c;50;1000\nhttps://shop.example/d;30;800\nhttps://shop.example/f;200;2000\nhttps://shop.example/g;80;800\nhttps://shop.example/h;20;200\n"
+}

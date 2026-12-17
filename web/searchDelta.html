@@ -1,0 +1,107 @@
+<div class="kc26 ym-hide-content" data-private-calculation>
+  <p class="kc-lead">Какие страницы потеряли клики, а какие выросли? Сравните два отчёта из одной поисковой системы и посмотрите, что скрывает общий итог.</p>
+  <div class="kc-bar">
+    <strong data-k="mode" role="status">Учебный пример</strong>
+    <div class="kc-actions">
+      <button type="button" data-k="demo">Загрузить пример</button>
+      <button type="button" data-k="clear">Очистить</button>
+    </div>
+  </div>
+  <div data-k="summary" class="kc-summary" hidden>
+    <div class="kc-total"><h2 data-k="headline" tabindex="-1">Изменение кликов</h2>
+      <strong data-k="sum"></strong><p data-k="basis"></p></div>
+    <div class="kc-compare"><h3>Баланс по страницам</h3><div data-k="compare"></div>
+      <button type="button" data-k="details">Показать подробности ↓</button></div>
+  </div>
+  <div class="kc-info">
+    <p>Файлы остаются в этой вкладке. Используйте только публичные адреса без персональных данных, параметров и секретных ссылок. Калькулятор не открывает страницы.</p>
+    <details><summary>Как подготовить два отчёта</summary>
+      <ol>
+        <li>Выберите один сайт и один источник. Сгруппируйте клики и показы по полному адресу страницы за весь период. У каждого адреса должна быть одна строка.</li>
+        <li>Возьмите два завершённых периода без пересечения, до 366 дней каждый. Количество понедельников, вторников и остальных дней недели должно совпадать.</li>
+        <li>Уточните тип поиска, раздел сайта, страну, устройство и запросы. Для одинаковых фильтров укажите одинаковый код, например WEB-ALL. Если часовой пояс источника не меняли, оставьте report.</li>
+        <li>Сохраните исходные итоги отчёта по страницам перед экспортом. Если на экране только сводка по сайту, неизвестен лимит строк или неясна причина пропусков, снимите подтверждения. В расчёт войдут общие адреса.</li>
+        <li>Скачайте шаблон и приведите к нему столбцы. Подойдут CSV или TSV в UTF-8, до 10 000 строк данных и 1 500 000 байт на файл. Клики и показы укажите целыми числами от 0 до 1 000 000 000. Для этой модели кликов не может быть больше, чем показов.</li>
+      </ol>
+      <p>Сайт задайте с протоколом, например https://shop.example. В таблице нужен полный путь. Если параметры URL отличают одну страницу от другой, отложите сравнение до отдельной группировки. Удалять параметры автоматически нельзя.</p>
+    </details>
+  </div>
+  <section class="kc-block kc-until">
+    <label>Последний день с полными данными<input type="date" min="2000-01-01" max="2099-12-31" data-k="closedThrough" required></label>
+    <p>Проверьте в источнике, до какой даты данные уже окончательные. Оба периода должны завершиться к этому дню.</p>
+  </section>
+  <section class="kc-block" data-period="before">
+    <h2>Первый период</h2>
+    <div class="kc-dates">
+      <label>Начало<input type="date" required min="2000-01-01" max="2099-12-31" data-k="before.from"></label>
+      <label>Конец включительно<input type="date" required min="2000-01-01" max="2099-12-31" data-k="before.to"></label>
+      <label>Источник<select data-k="before.source"><option value="gsc">Google Search Console</option><option value="webmaster">Яндекс Вебмастер</option></select></label>
+      <label>Сайт без слеша в конце<input type="text" data-k="before.origin" required maxlength="2048" placeholder="https://shop.example" spellcheck="false"></label>
+      <label>Код фильтров<input type="text" data-k="before.filterKey" required maxlength="64" placeholder="WEB-ALL" spellcheck="false"></label>
+      <label>Часовой пояс отчёта<input type="text" data-k="before.timeZone" required maxlength="64" placeholder="report" spellcheck="false"></label>
+    </div>
+    <h3>Итоги отчёта по страницам до выгрузки</h3>
+    <p class="kc-muted">Если значение неизвестно, оставьте поле пустым. Суммы из загружаемого файла для проверки не подходят.</p>
+    <div class="kc-dates">
+      <label>Строки<input type="text" inputmode="numeric" maxlength="32" data-k="before.rows" placeholder="Неизвестно"></label>
+      <label>Клики<input type="text" inputmode="numeric" maxlength="32" data-k="before.clicks" placeholder="Неизвестно"></label>
+      <label>Показы<input type="text" inputmode="numeric" maxlength="32" data-k="before.impressions" placeholder="Неизвестно"></label>
+    </div>
+    <div data-k="beforeRows" class="kc-sheet"></div>
+    <label class="kc-check"><input type="checkbox" data-k="before.complete">Выгружены все страницы за период, без ограничения числа строк.</label>
+    <label class="kc-check"><input type="checkbox" data-k="before.absentIsZero">Если адреса нет в этом отчёте, у него точно ноль кликов и показов.</label>
+  </section>
+  <section class="kc-block" data-period="after">
+    <h2>Второй период</h2>
+    <div class="kc-dates">
+      <label>Начало<input type="date" required min="2000-01-01" max="2099-12-31" data-k="after.from"></label>
+      <label>Конец включительно<input type="date" required min="2000-01-01" max="2099-12-31" data-k="after.to"></label>
+      <label>Источник<select data-k="after.source"><option value="gsc">Google Search Console</option><option value="webmaster">Яндекс Вебмастер</option></select></label>
+      <label>Сайт без слеша в конце<input type="text" data-k="after.origin" required maxlength="2048" placeholder="https://shop.example" spellcheck="false"></label>
+      <label>Код фильтров<input type="text" data-k="after.filterKey" required maxlength="64" placeholder="WEB-ALL" spellcheck="false"></label>
+      <label>Часовой пояс отчёта<input type="text" data-k="after.timeZone" required maxlength="64" placeholder="report" spellcheck="false"></label>
+    </div>
+    <h3>Итоги отчёта по страницам до выгрузки</h3>
+    <p class="kc-muted">Если значение неизвестно, оставьте поле пустым. Суммы из загружаемого файла для проверки не подходят.</p>
+    <div class="kc-dates">
+      <label>Строки<input type="text" inputmode="numeric" maxlength="32" data-k="after.rows" placeholder="Неизвестно"></label>
+      <label>Клики<input type="text" inputmode="numeric" maxlength="32" data-k="after.clicks" placeholder="Неизвестно"></label>
+      <label>Показы<input type="text" inputmode="numeric" maxlength="32" data-k="after.impressions" placeholder="Неизвестно"></label>
+    </div>
+    <div data-k="afterRows" class="kc-sheet"></div>
+    <label class="kc-check"><input type="checkbox" data-k="after.complete">Выгружены все страницы за период, без ограничения числа строк.</label>
+    <label class="kc-check"><input type="checkbox" data-k="after.absentIsZero">Если адреса нет в этом отчёте, у него точно ноль кликов и показов.</label>
+  </section>
+  <section class="kc-block">
+    <h2>Сверка выгрузок</h2>
+    <p>Данные о датах, сайте и фильтрах проверьте сами. Три столбца файла не содержат всех настроек отчёта.</p>
+    <div class="kc-actions"><button type="button" class="kc-primary" data-k="run">Сравнить периоды</button>
+      <button type="button" data-k="export" disabled>Скачать результат CSV</button></div>
+    <p data-k="success" role="status" class="kc-muted"></p>
+    <div data-k="controls"></div>
+    <div data-k="reasons" class="kc-alert" hidden></div>
+    <div class="kc-actions" data-k="fix" hidden>
+      <button type="button" data-k="fixBefore">Заменить первую выгрузку</button>
+      <button type="button" data-k="fixAfter">Заменить вторую выгрузку</button>
+    </div>
+  </section>
+  <div data-k="error" class="kc-error" role="alert" tabindex="-1" hidden></div>
+  <section class="kc-block" data-k="report" hidden>
+    <h2 tabindex="-1" data-k="detailTitle">Изменение по страницам</h2>
+    <p data-k="note"></p>
+    <div data-k="metrics" class="kc-metrics"></div>
+    <div class="kc-actions" role="group" aria-label="Страницы по изменению кликов">
+      <button type="button" data-view="loss">Потери</button>
+      <button type="button" data-view="gain">Рост</button>
+      <button type="button" data-view="flat">Без изменений</button>
+      <button type="button" data-view="only">Только в одном файле</button>
+    </div>
+    <div data-k="table" aria-live="polite"></div>
+    <ul data-k="tips"></ul>
+    <details><summary>Как посчитана доля потерь</summary>
+      <p>Потерю страницы делим на сумму всех снижений. Если пять страниц потеряли 500 кликов, то на страницу с потерей 200 приходится 40%. Рост на других страницах меняет общий результат, но не эту долю.</p>
+      <p>Переезд страницы может выглядеть как потеря по старому адресу и рост по новому. Отдельно проверьте перенаправления, спрос и видимость страниц. По двум файлам нельзя установить причину изменения.</p>
+    </details>
+  </section>
+  <noscript>Для сравнения включите JavaScript в браузере.</noscript>
+</div>

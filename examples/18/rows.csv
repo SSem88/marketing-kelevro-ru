@@ -1,0 +1,6 @@
+﻿"Откуда";"Куда"
+"/stul";"/catalog/stul"
+"/stol";"/mebel/stol"
+"/mebel/stol";"/catalog/stol"
+"/kreslo";"/chair"
+"/chair";"/kreslo"

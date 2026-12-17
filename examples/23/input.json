@@ -1,0 +1,29 @@
+{
+  "brand": "Лунный кедр",
+  "site": "kedr.example",
+  "replies": [
+    {
+      "engine": "Алиса AI",
+      "question": "Где заказать кухню в Ростове?",
+      "answer": "Советую мастерскую «Лунный кедр».",
+      "sources": [
+        "kedr.example"
+      ],
+      "pick": true
+    },
+    {
+      "engine": "ChatGPT",
+      "question": "Где заказать кухню в Ростове?",
+      "answer": "Есть мастерская «Лунный кедр».",
+      "sources": [],
+      "pick": false
+    },
+    {
+      "engine": "Perplexity",
+      "question": "Где заказать кухню в Ростове?",
+      "answer": "Сравните срок изготовления и гарантию.",
+      "sources": [],
+      "pick": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "cohortFrom": "2026-11-02",
+  "cohortTo": "2026-11-08",
+  "windowDays": 30,
+  "cutoff": "2026-12-07",
+  "comparable": true,
+  "coverageConfirmed": true,
+  "costs": "campaign_id;ad_cost;team_cost;leads\nC01;6000;1000;30\nC02;4000;1000;40\n",
+  "payments": "payment_id;campaign_id;paid;refund;variable\nP01;C01;12000;1000;3000\nP02;C01;5000;0;1500\nP03;C02;7200;200;2500\nP04;C02;2000;2000;0\n"
+}

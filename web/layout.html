@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="CSP_POLICY">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="26 инструментов КЕЛЕВРО для расчёта бюджета, проверки заявок и оценки работы маркетинга. Локальная версия marketing-kelevro-ru.">
+<title>КЕЛЕВРО · 26 инструментов маркетинга и продаж · marketing-kelevro-ru</title>
+<style>APP_CSS</style>
+</head>
+<body>
+<header><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true"></span>КЕЛЕВРО</div>
+<span class="tag">marketing-kelevro-ru</span><span class="privacy"><i></i> Расчёты без сети</span></div></header>
+<div class="wrap shell">
+<aside>
+<details id="nav" open>
+<summary>Инструменты <span id="count">26</span></summary>
+<label class="sr" for="search">Поиск по названию или номеру</label>
+<input type="search" id="search" placeholder="Поиск по названию или №" autocomplete="off">
+<nav id="tools" aria-label="Список инструментов"></nav>
+</details>
+</aside>
+<main>
+<div class="kicker" id="category"></div>
+<h1 tabindex="-1" id="title"></h1>
+<p class="intro" id="intro"></p>
+<div id="standard">
+<div class="columns">
+<section class="card editor">
+<div class="row"><h2>Исходные данные</h2><button id="reset" class="plain" type="button">Вернуть пример</button></div>
+<p id="source"></p>
+<form id="form" autocomplete="off" novalidate>
+<div id="fields"></div>
+<p role="alert" id="error" hidden></p>
+<button class="go" type="submit">Рассчитать <span aria-hidden="true">↗</span></button>
+</form>
+<div class="actions"><button type="button" id="import">Открыть JSON</button><input id="file" type="file" accept=".json" hidden>
+<button id="save" type="button">Сохранить данные</button></div>
+</section>
+<div class="right">
+<section class="card score" aria-live="polite" aria-atomic="true"><div id="headline"></div>
+<strong id="value"></strong><p id="note"></p><div id="metrics"></div>
+<div class="actions"><button id="csv" type="button">Отчёт CSV</button><button id="json" type="button">Отчёт JSON</button></div>
+</section>
+<section class="card advice" id="tips"></section>
+</div></div>
+<section id="tables"></section>
+</div>
+<template id="campaigns-template">CAMPAIGNS_FORM</template>
+<template id="response-template">RESPONSE_FORM</template>
+<template id="searchDelta-template">SEARCH_DELTA_FORM</template>
+<div id="editor-panel" hidden>
+<div id="editor-editor"></div>
+<details class="card method" open>
+<summary>Файлы для командной строки</summary>
+<p>Можно открыть обезличенные исходные данные в JSON или сохранить их для повторной проверки. Технический CSV показывает каждое значение по его пути в отчёте.</p>
+<div class="actions">
+<button type="button" id="editor-open">Открыть JSON</button>
+<input id="editor-file" type="file" accept=".json" hidden>
+<button type="button" id="editor-save">Сохранить данные</button>
+<button type="button" id="editor-json">Отчёт JSON</button>
+<button type="button" id="editor-csv">Технический CSV</button>
+</div>
+<p id="editor-status" role="status" aria-live="polite"></p>
+</details>
+</div>
+<details class="card method" open><summary>Как устроен расчёт</summary><p id="method"></p></details>
+<section class="card next" aria-labelledby="next-title">
+<div class="kicker">КЕЛЕВРО · <span id="service"></span></div>
+<h2 id="next-title"></h2>
+<p id="next-text"></p>
+<div class="links">
+<a id="service-link" target="_blank" rel="noopener noreferrer"></a>
+<a id="tool-link" target="_blank" rel="noopener noreferrer">Открыть инструмент на сайте</a>
+</div>
+<p class="help">Ссылки ведут на сайт без передачи введённых значений.</p>
+</section>
+<footer>Примеры условные. Используйте обезличенные данные. При смене инструмента несохранённые изменения сбрасываются.</footer>
+</main>
+</div>
+<noscript>Для локальных расчётов разрешите выполнение JavaScript.</noscript>
+<script>APP_JS</script>
+</body></html>

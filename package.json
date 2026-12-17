@@ -1,0 +1,28 @@
+{
+  "name": "marketing-kelevro-ru",
+  "version": "0.4.0",
+  "description": "26 инструментов для маркетинга и продаж от КЕЛЕВРО. Расчёты в браузере и Node.js, методики, учебные данные и контрольные отчёты. Работают без сети.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "example": "node calculate.mjs 1",
+    "build": "node web/build.mjs"
+  },
+  "keywords": [
+    "marketing-analytics",
+    "nodejs",
+    "seo",
+    "crm",
+    "utm",
+    "csv",
+    "russian",
+    "kelevro",
+    "rostov",
+    "marketing-agency"
+  ],
+  "author": "КЕЛЕВРО"
+}
