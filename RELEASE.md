@@ -1,6 +1,6 @@
 # Сколько можно заплатить за заявку и ещё 25 задач маркетинга
 
-Выпуск `SSem88/marketing-kelevro-ru` · 0.4.0. Лицензия не предоставлена.
+Выпуск `SSem88/marketing-kelevro-ru` · 0.4.1. Лицензия не предоставлена.
 
 В [примере № 26](examples/26/README.md) пять страниц потеряли 500 кликов, две прибавили 200. Сравните полный результат с расчётом по общим страницам и проверьте, что пропуск не превращается в ноль при неполной выгрузке. Запустите `node calculate.mjs 26`.
 
@@ -21,4 +21,4 @@
 - [Инструмент «Допустимая цена заявки»](https://kelevro.ru/instrumenty/stoimost-zayavki?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=01_release_tool)
 - [Проверить цену заявки](https://kelevro.ru/uslugi/reklama/kontekstnaya-reklama?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=01_release_service) · Настройка контекстной рекламы
 
-[Все 26 инструментов и услуги](README.md#routes)
+[Страница инструмента](tools/stoimost-zayavki/README.md) · [Все 26 инструментов](README.md#routes)

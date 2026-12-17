@@ -37,6 +37,6 @@
 - [Инструмент «Сверка сведений о компании»](https://kelevro.ru/instrumenty/sverka-faktov-kompanii?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=20_example_tool)
 - [Сверить карточки филиалов](https://kelevro.ru/uslugi/seo/prodvizhenie-na-kartah?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=20_example_service) · Продвижение на картах
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/sverka-faktov-kompanii/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

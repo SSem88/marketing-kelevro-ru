@@ -41,6 +41,6 @@
 - [Инструмент «Стоимость состоявшегося визита»](https://kelevro.ru/instrumenty/stoimost-sostoyavshegosya-vizita?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=08_example_tool)
 - [Сверить записи и визиты](https://kelevro.ru/uslugi/analitika/skvoznaya-analitika?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=08_example_service) · Сквозная аналитика
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/stoimost-sostoyavshegosya-vizita/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

@@ -37,6 +37,6 @@
 - [Инструмент «Источники ответов нейросетей»](https://kelevro.ru/instrumenty/istochniki-nejrosetej?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=19_example_tool)
 - [Разобрать источники ответов](https://kelevro.ru/uslugi/seo/geo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=19_example_service) · GEO-продвижение
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/istochniki-nejrosetej/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

@@ -1,5 +1,10 @@
 # Журнал изменений
 
+## Версия 0.4.1
+
+- У каждого из 26 инструментов есть [отдельная страница](README.md#routes) с методикой, учебным примером, ссылками на инструмент и услугу.
+- Ссылки на статьи появляются на страницах соответствующих инструментов после проверки публикации на сайте.
+
 ## 17 декабря 2026 · Версия 0.4.0
 
 - Добавлен [№ 26, потери поисковых кликов](examples/26/README.md) для командной строки и автономного файла.
@@ -43,4 +48,4 @@
 - [Инструмент «Проверка карты перенаправлений»](https://kelevro.ru/instrumenty/proverka-redirektov?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=18_changelog_tool)
 - [Проверить перенаправления](https://kelevro.ru/uslugi/sajty/podderzhka-sajta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=18_changelog_service) · Поддержка сайта
 
-[Все 26 инструментов и услуги](README.md#routes)
+[Страница инструмента](tools/proverka-redirektov/README.md) · [Все 26 инструментов](README.md#routes)

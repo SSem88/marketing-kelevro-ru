@@ -1,0 +1,37 @@
+name: Проверка опубликованных статей
+on:
+  schedule:
+    - cron: '37 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: published-articles
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'SSem88/marketing-kelevro-ru' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Проверить правила сопоставления
+        run: python3 -B -m unittest discover -s scripts -p 'test_*.py'
+      - name: Сверить с сайтом
+        run: python3 -B scripts/sync_articles.py
+      - name: Сохранить только новые ссылки
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- tools/*/README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Добавить ссылки на опубликованные разборы КЕЛЕВРО"
+          git push origin HEAD:refs/heads/main

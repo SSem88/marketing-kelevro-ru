@@ -36,6 +36,6 @@
 - [Инструмент «Конкуренция страниц в поиске»](https://kelevro.ru/instrumenty/konkurenciya-stranic?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=17_example_tool)
 - [Разобрать конкуренцию страниц](https://kelevro.ru/uslugi/seo/seo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=17_example_service) · SEO-продвижение
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/konkurenciya-stranic/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

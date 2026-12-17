@@ -2,11 +2,45 @@
 
 Сколько можно платить за заявку, если придёт 60 обращений вместо 100? Какие заявки не нашлись в CRM? Что проверить перед переездом сайта? У каждого инструмента есть методика, условный пример и контрольный результат в JSON и CSV.
 
-**SSem88/marketing-kelevro-ru** · Версия 0.4.0. Лицензия не предоставлена.
+**SSem88/marketing-kelevro-ru** · Версия 0.4.1. Лицензия не предоставлена.
 
-[Автономный файл](marketing-kelevro-ru.html) · [Примеры](#examples) · [Командная строка](#cli) · [Материалы КЕЛЕВРО](#routes)
+[Все 26 инструментов](#routes) · [Автономный файл](marketing-kelevro-ru.html) · [Примеры](#examples) · [Командная строка](#cli)
 
 ![Рабочее окно КЕЛЕВРО. Расчёт цены заявки при плане в 100 обращений](docs/preview.png)
+
+<a id="routes"></a>
+## Выберите инструмент
+
+Нажмите на название, чтобы открыть страницу инструмента с примером расчёта, ссылкой на онлайн-версию и профильной услугой КЕЛЕВРО.
+
+| № | Инструмент | Что можно проверить |
+|---|---|---|
+| 01 | [Допустимая цена заявки](tools/stoimost-zayavki/README.md) | Определите верхнюю границу расходов на рекламу за одну целевую заявку с учётом оплаты команды и желаемого дохода с заказа. |
+| 02 | [Сравнение смет подрядчиков](tools/sravnenie-smet/README.md) | Сравните два или три предложения на одинаковый набор работ за 3, 6 и 12 месяцев. Найдите пропуски в сметах. |
+| 03 | [Цена пропущенных звонков](tools/propushchennye-zvonki/README.md) | Оцените, сколько маржинального дохода может принести ответ на пропущенные звонки и при каких затратах смена окупится. |
+| 04 | [Проверка воронки продаж](tools/voronka-prodazh/README.md) | Сравните переходы между пятью этапами. Выберите один из них и посмотрите, как изменится ожидаемое число оплат. |
+| 05 | [Проверка отчёта агентства](tools/proverka-otcheta-agentstva/README.md) | Сверьте цену обращения в рекламном отчёте с полной стоимостью целевой заявки и нового клиента, который сохранил покупку. |
+| 06 | [Бюджет от плана продаж](tools/byudzhet-ot-plana-prodazh/README.md) | Задайте план в оплаченных заказах и две конверсии. Получите ориентир по числу заявок, переходов и бюджету с учётом работы команды. |
+| 07 | [Срок окупаемости привлечения](tools/srok-okupaemosti-privlecheniya/README.md) | Сложите доход от первых и повторных заказов одной группы клиентов по месяцам. Учтите возвраты и проверьте срок окупаемости. |
+| 08 | [Стоимость состоявшегося визита](tools/stoimost-sostoyavshegosya-vizita/README.md) | Сопоставьте стоимость записи, состоявшегося визита и первого посещения. Учитывайте отмены, переносы и повторные визиты. |
+| 09 | [Расходы вне зоны обслуживания](tools/zayavki-iz-chuzhih-gorodov/README.md) | Сравните затраты, заявки и заказы по городам. Найдите регионы за пределами зоны обслуживания, в которых не было продаж. |
+| 10 | [Окупаемость CRM](tools/okupaemost-crm/README.md) | Сопоставьте стоимость внедрения, лицензий и поддержки с экономией времени, которую действительно можно перевести в деньги. |
+| 11 | [Сборка и проверка UTM-меток](tools/proverka-utm-metok/README.md) | Соберите ссылку для кампании. Найдите повторяющиеся UTM-метки и разные написания источника в ссылках одной площадки. |
+| 12 | [Что улучшить на сайте и в продажах](tools/rost-konversii-sajta/README.md) | Сравните три сценария с одинаковым бюджетом. Меняйте по одному показателю и смотрите, где быстрее растёт число оплат. |
+| 13 | [Окупаемость скидки](tools/okupaemost-skidki/README.md) | Рассчитайте, сколько товара нужно продать со скидкой, чтобы сохранить маржинальный доход с учётом затрат на акцию. |
+| 14 | [Окупаемость автоматизации](tools/okupaemost-avtomatizacii/README.md) | Учтите разработку, подписку, проверку результатов и исправление ошибок. Оцените, сколько часов и денег останется у команды. |
+| 15 | [Загрузка отдела продаж](tools/zagruzka-otdela-prodazh/README.md) | Сопоставьте поток обращений и число менеджеров по часам. Оцените требуемую смену в пик и остаток работы к концу дня. |
+| 16 | [SEO-страницы с потенциалом роста](tools/seo-potencial-stranic/README.md) | Сравните кликабельность по похожим запросам сайта на близких позициях и выберите страницы для ручной проверки. |
+| 17 | [Конкуренция страниц в поиске](tools/konkurenciya-stranic/README.md) | Найдите запросы, по которым разные страницы сайта по очереди лидируют по показам. Посмотрите историю смен по периодам. |
+| 18 | [Проверка карты перенаправлений](tools/proverka-redirektov/README.md) | Сопоставьте список старых URL с картой переезда. Найдите пропущенные правила, зацикливания и длинные цепочки. |
+| 19 | [Источники ответов нейросетей](tools/istochniki-nejrosetej/README.md) | Сравните источники из ответов о своей компании и конкурентах. Узнайте, на какие домены и публикации чаще дают ссылки. |
+| 20 | [Сверка сведений о компании](tools/sverka-faktov-kompanii/README.md) | Сверьте данные сайта, карточек организации и ответов ИИ с актуальным списком. Посмотрите отличия и пропуски по каждому полю. |
+| 21 | [Окупаемость ведения рекламы](tools/okupaemost-vedeniya-direkta/README.md) | Сравните расходы на агентство и на свою команду за три месяца. Узнайте, сколько дополнительных заказов покроют разницу. |
+| 22 | [Поиск потерянных заявок](tools/poteryannye-zayavki/README.md) | Сверьте два списка по общему номеру заявки. Найдите пропуски, дубли и записи, которые есть только в CRM. |
+| 23 | [Видимость в нейросетях](tools/proverka-geo/README.md) | Вставьте ответы Алисы, ChatGPT или других систем. Проверьте упоминания бренда, ссылки на сайт и рекомендации. |
+| 24 | [Доходность рекламных кампаний](tools/dohod-po-kampaniyam/README.md) | Сопоставьте расходы и оплаты, вычтите возвраты и проверьте, сколько остаётся на рубль рекламы в каждой кампании. |
+| 25 | [Скорость ответа клиентам](tools/srok-pervogo-otveta/README.md) | Проверьте, кто ещё ждёт первого ответа сотрудника. Найдите просрочки по каналам и часам с учётом рабочих смен. |
+| 26 | [Потери поисковых кликов](tools/poteri-poiskovyh-klikov/README.md) | Сравните два отчёта по страницам и проверьте, сколько кликов потерял сайт, где был рост и какую часть потерь он компенсировал. |
 
 ## Новое · как пять страниц потеряли 500 кликов, когда по сайту видно только −300
 
@@ -96,40 +130,6 @@ node --test
 | 24 | [Доходность рекламных кампаний](examples/24/README.md) | `node calculate.mjs 24` | 4 000 ₽ |
 | 25 | [Скорость ответа клиентам](examples/25/README.md) | `node calculate.mjs 25` | 3 из 6 (50 %) |
 | 26 | [Потери поисковых кликов](examples/26/README.md) | `node calculate.mjs 26` | −300 кликов |
-
-<a id="routes"></a>
-## Инструменты и услуги на сайте
-
-Для локальных расчётов переходить на сайт не нужно. Метки ссылок обозначают инструмент и место перехода в проекте. Введённые значения в ссылки не попадают.
-
-| № | Инструмент | Обсудить задачу с КЕЛЕВРО |
-|---|---|---|
-| 01 | [Допустимая цена заявки](https://kelevro.ru/instrumenty/stoimost-zayavki?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=01_readme_tool) | [Проверить цену заявки](https://kelevro.ru/uslugi/reklama/kontekstnaya-reklama?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=01_readme_service) · Настройка контекстной рекламы |
-| 02 | [Сравнение смет подрядчиков](https://kelevro.ru/instrumenty/sravnenie-smet?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=02_readme_tool) | [Сопоставить сметы](https://kelevro.ru/uslugi/strategiya-i-audit/audit-marketinga?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=02_readme_service) · Аудит маркетинга |
-| 03 | [Цена пропущенных звонков](https://kelevro.ru/instrumenty/propushchennye-zvonki?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=03_readme_tool) | [Разобрать пропущенные звонки](https://kelevro.ru/uslugi/otdely-prodazh/audit-otdela-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=03_readme_service) · Аудит отдела продаж |
-| 04 | [Проверка воронки продаж](https://kelevro.ru/instrumenty/voronka-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=04_readme_tool) | [Проверить воронку](https://kelevro.ru/uslugi/otdely-prodazh/audit-otdela-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=04_readme_service) · Аудит отдела продаж |
-| 05 | [Проверка отчёта агентства](https://kelevro.ru/instrumenty/proverka-otcheta-agentstva?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=05_readme_tool) | [Разобрать отчёт агентства](https://kelevro.ru/uslugi/strategiya-i-audit/audit-marketinga?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=05_readme_service) · Аудит маркетинга |
-| 06 | [Бюджет от плана продаж](https://kelevro.ru/instrumenty/byudzhet-ot-plana-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=06_readme_tool) | [Сверить план и бюджет](https://kelevro.ru/uslugi/strategiya-i-audit/marketingovaya-strategiya?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=06_readme_service) · Маркетинговая стратегия |
-| 07 | [Срок окупаемости привлечения](https://kelevro.ru/instrumenty/srok-okupaemosti-privlecheniya?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=07_readme_tool) | [Разобрать срок окупаемости](https://kelevro.ru/uslugi/analitika/skvoznaya-analitika?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=07_readme_service) · Сквозная аналитика |
-| 08 | [Стоимость состоявшегося визита](https://kelevro.ru/instrumenty/stoimost-sostoyavshegosya-vizita?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=08_readme_tool) | [Сверить записи и визиты](https://kelevro.ru/uslugi/analitika/skvoznaya-analitika?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=08_readme_service) · Сквозная аналитика |
-| 09 | [Расходы вне зоны обслуживания](https://kelevro.ru/instrumenty/zayavki-iz-chuzhih-gorodov?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=09_readme_tool) | [Проверить географию рекламы](https://kelevro.ru/uslugi/reklama/kontekstnaya-reklama?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=09_readme_service) · Настройка контекстной рекламы |
-| 10 | [Окупаемость CRM](https://kelevro.ru/instrumenty/okupaemost-crm?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=10_readme_tool) | [Оценить внедрение CRM](https://kelevro.ru/uslugi/crm-i-avtomatizaciya/vnedrenie-crm?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=10_readme_service) · Внедрение CRM |
-| 11 | [Сборка и проверка UTM-меток](https://kelevro.ru/instrumenty/proverka-utm-metok?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=11_readme_tool) | [Проверить передачу меток](https://kelevro.ru/uslugi/analitika/skvoznaya-analitika?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=11_readme_service) · Сквозная аналитика |
-| 12 | [Что улучшить на сайте и в продажах](https://kelevro.ru/instrumenty/rost-konversii-sajta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=12_readme_tool) | [Разобрать путь до заявки](https://kelevro.ru/uslugi/sajty/razrabotka-lendinga?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=12_readme_service) · Разработка лендинга |
-| 13 | [Окупаемость скидки](https://kelevro.ru/instrumenty/okupaemost-skidki?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=13_readme_tool) | [Проверить условия акции](https://kelevro.ru/uslugi/strategiya-i-audit/marketingovaya-strategiya?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=13_readme_service) · Маркетинговая стратегия |
-| 14 | [Окупаемость автоматизации](https://kelevro.ru/instrumenty/okupaemost-avtomatizacii?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=14_readme_tool) | [Оценить автоматизацию](https://kelevro.ru/uslugi/ii/ii-avtomatizaciya?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=14_readme_service) · ИИ-автоматизация |
-| 15 | [Загрузка отдела продаж](https://kelevro.ru/instrumenty/zagruzka-otdela-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=15_readme_tool) | [Разобрать нагрузку отдела](https://kelevro.ru/uslugi/otdely-prodazh/audit-otdela-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=15_readme_service) · Аудит отдела продаж |
-| 16 | [SEO-страницы с потенциалом роста](https://kelevro.ru/instrumenty/seo-potencial-stranic?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=16_readme_tool) | [Найти точки роста SEO](https://kelevro.ru/uslugi/seo/seo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=16_readme_service) · SEO-продвижение |
-| 17 | [Конкуренция страниц в поиске](https://kelevro.ru/instrumenty/konkurenciya-stranic?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=17_readme_tool) | [Разобрать конкуренцию страниц](https://kelevro.ru/uslugi/seo/seo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=17_readme_service) · SEO-продвижение |
-| 18 | [Проверка карты перенаправлений](https://kelevro.ru/instrumenty/proverka-redirektov?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=18_readme_tool) | [Проверить перенаправления](https://kelevro.ru/uslugi/sajty/podderzhka-sajta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=18_readme_service) · Поддержка сайта |
-| 19 | [Источники ответов нейросетей](https://kelevro.ru/instrumenty/istochniki-nejrosetej?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=19_readme_tool) | [Разобрать источники ответов](https://kelevro.ru/uslugi/seo/geo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=19_readme_service) · GEO-продвижение |
-| 20 | [Сверка сведений о компании](https://kelevro.ru/instrumenty/sverka-faktov-kompanii?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=20_readme_tool) | [Сверить карточки филиалов](https://kelevro.ru/uslugi/seo/prodvizhenie-na-kartah?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=20_readme_service) · Продвижение на картах |
-| 21 | [Окупаемость ведения рекламы](https://kelevro.ru/instrumenty/okupaemost-vedeniya-direkta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=21_readme_tool) | [Разобрать мою смету](https://kelevro.ru/uslugi/reklama/kontekstnaya-reklama/vedenie-yandeks-direkta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=21_readme_service) · Ведение Яндекс Директа |
-| 22 | [Поиск потерянных заявок](https://kelevro.ru/instrumenty/poteryannye-zayavki?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=22_readme_tool) | [Проверить путь заявки](https://kelevro.ru/uslugi/crm-i-avtomatizaciya/vnedrenie-crm?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=22_readme_service) · Внедрение CRM |
-| 23 | [Видимость в нейросетях](https://kelevro.ru/instrumenty/proverka-geo?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=23_readme_tool) | [Обсудить видимость бренда](https://kelevro.ru/uslugi/seo/geo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=23_readme_service) · GEO-продвижение |
-| 24 | [Доходность рекламных кампаний](https://kelevro.ru/instrumenty/dohod-po-kampaniyam?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=24_readme_tool) | [Обсудить связь рекламы с оплатами](https://kelevro.ru/uslugi/analitika/skvoznaya-analitika?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=24_readme_service) · Сквозная аналитика |
-| 25 | [Скорость ответа клиентам](https://kelevro.ru/instrumenty/srok-pervogo-otveta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=25_readme_tool) | [Обсудить задержки первого ответа](https://kelevro.ru/uslugi/otdely-prodazh/audit-otdela-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=25_readme_service) · Аудит отдела продаж |
-| 26 | [Потери поисковых кликов](https://kelevro.ru/instrumenty/poteri-poiskovyh-klikov?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=26_readme_tool) | [Обсудить падение кликов](https://kelevro.ru/uslugi/seo/seo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=26_readme_service) · SEO-продвижение |
 
 ## Расчёт на своих данных
 

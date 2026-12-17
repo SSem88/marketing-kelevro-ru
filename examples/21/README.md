@@ -35,6 +35,6 @@
 - [Инструмент «Окупаемость ведения рекламы»](https://kelevro.ru/instrumenty/okupaemost-vedeniya-direkta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=21_example_tool)
 - [Разобрать мою смету](https://kelevro.ru/uslugi/reklama/kontekstnaya-reklama/vedenie-yandeks-direkta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=21_example_service) · Ведение Яндекс Директа
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/okupaemost-vedeniya-direkta/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

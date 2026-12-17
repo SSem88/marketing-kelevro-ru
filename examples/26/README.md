@@ -42,4 +42,4 @@ node calculate.mjs 26 examples/26/input.json --csv
 - [Потери поисковых кликов](https://kelevro.ru/instrumenty/poteri-poiskovyh-klikov?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=26_example_tool)
 - [Обсудить падение кликов](https://kelevro.ru/uslugi/seo/seo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=26_example_service) · SEO-продвижение
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/poteri-poiskovyh-klikov/README.md) · [Все 26 инструментов](../../README.md#routes)

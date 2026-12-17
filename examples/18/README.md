@@ -39,6 +39,6 @@
 - [Инструмент «Проверка карты перенаправлений»](https://kelevro.ru/instrumenty/proverka-redirektov?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=18_example_tool)
 - [Проверить перенаправления](https://kelevro.ru/uslugi/sajty/podderzhka-sajta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=18_example_service) · Поддержка сайта
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/proverka-redirektov/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

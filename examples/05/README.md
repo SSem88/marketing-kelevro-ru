@@ -42,6 +42,6 @@
 - [Инструмент «Проверка отчёта агентства»](https://kelevro.ru/instrumenty/proverka-otcheta-agentstva?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=05_example_tool)
 - [Разобрать отчёт агентства](https://kelevro.ru/uslugi/strategiya-i-audit/audit-marketinga?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=05_example_service) · Аудит маркетинга
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/proverka-otcheta-agentstva/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

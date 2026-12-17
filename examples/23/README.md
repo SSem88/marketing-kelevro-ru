@@ -31,6 +31,6 @@
 - [Инструмент «Видимость в нейросетях»](https://kelevro.ru/instrumenty/proverka-geo?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=23_example_tool)
 - [Обсудить видимость бренда](https://kelevro.ru/uslugi/seo/geo-prodvizhenie?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=23_example_service) · GEO-продвижение
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/proverka-geo/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

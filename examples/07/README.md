@@ -36,6 +36,6 @@
 - [Инструмент «Срок окупаемости привлечения»](https://kelevro.ru/instrumenty/srok-okupaemosti-privlecheniya?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=07_example_tool)
 - [Разобрать срок окупаемости](https://kelevro.ru/uslugi/analitika/skvoznaya-analitika?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=07_example_service) · Сквозная аналитика
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/srok-okupaemosti-privlecheniya/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

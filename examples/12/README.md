@@ -42,6 +42,6 @@
 - [Инструмент «Что улучшить на сайте и в продажах»](https://kelevro.ru/instrumenty/rost-konversii-sajta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=12_example_tool)
 - [Разобрать путь до заявки](https://kelevro.ru/uslugi/sajty/razrabotka-lendinga?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=12_example_service) · Разработка лендинга
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/rost-konversii-sajta/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

@@ -42,6 +42,6 @@ UTM-метки помогают отличить переходы из разн�
 - [Инструмент «Сборка и проверка UTM-меток»](https://kelevro.ru/instrumenty/proverka-utm-metok?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=11_example_tool)
 - [Проверить передачу меток](https://kelevro.ru/uslugi/analitika/skvoznaya-analitika?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=11_example_service) · Сквозная аналитика
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/proverka-utm-metok/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

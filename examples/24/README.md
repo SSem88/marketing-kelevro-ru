@@ -58,4 +58,4 @@ node calculate.mjs dohod-po-kampaniyam examples/24/input.json --csv
 - [Доходность рекламных кампаний](https://kelevro.ru/instrumenty/dohod-po-kampaniyam?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=24_example_tool)
 - [Обсудить связь рекламы с оплатами](https://kelevro.ru/uslugi/analitika/skvoznaya-analitika?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=24_example_service) · Сквозная аналитика
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/dohod-po-kampaniyam/README.md) · [Все 26 инструментов](../../README.md#routes)

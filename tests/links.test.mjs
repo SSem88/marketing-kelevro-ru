@@ -44,11 +44,13 @@ test('Имя локального пакета, темы и доступный �
     assert.ok(html.includes(pkg.name));
 });
 
-test('Для каждого расчёта есть инструмент и переход к услуге', () => {
+test('Для каждого расчёта есть страница, инструмент и профильная услуга', () => {
     assert.equal(catalog.length, 26);
     assert.equal(new Set(catalog.map(i => i.cta)).size, catalog.length);
     for (const item of catalog) {
         assert.equal(new URL(item.plannedUrl).pathname, '/instrumenty/' + item.slug);
+        assert.ok(!('articleUrl' in item || 'articleTitle' in item));
+        assert.ok(read('README.md').includes('[' + item.name + '](tools/' + item.slug + '/README.md)'));
         assert.match(new URL(item.serviceUrl).pathname, /^\/uslugi\/[a-z0-9/-]+$/);
         for (const key of ['title', 'text', 'cta', 'service']) assert.ok(item[key].trim());
     }
@@ -62,11 +64,19 @@ test('В документации, каталоге и интерфейсе ме
     }
     function page(name, place, items) {
         const content = read(name);
-        assert.ok(!content.includes('https://kelevro.ru/blog/'), name);
+        assert.doesNotMatch(content, /анонс[ау]? с датой|следующие \d+ выходят|ближайшие\s+публикации/i);
+        if (place === 'readme') assert.ok(content.includes('# ' + items[0].name));
         if (place !== 'readme') assert.ok(content.includes('README.md#routes'), name);
         const links = [...content.matchAll(/\]\(([^)]+)\)/g)].map(m => m[1]);
         const external = links.filter(s => /^https?:/.test(s));
-        assert.equal(external.length, items.length * 2, name);
+        const posts = external.filter(s => s.startsWith('https://kelevro.ru/blog/'));
+        assert.ok(posts.length <= (place === 'readme' ? 1 : 0), name);
+        for (const post of posts) {
+            const url = new URL(post);
+            assert.match(url.pathname, /^\/blog\/[a-z0-9-]+$/);
+            assert.equal(url.search, '?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=' + numbered(items[0].n) + '_readme_article');
+        }
+        assert.equal(external.length, items.length * 2 + posts.length, name);
         for (const link of links.filter(s => !s.startsWith('#') && !external.includes(s))) {
             assert.ok(existsSync(new URL(link, file(name))), name + ' / ' + link);
         }
@@ -79,7 +89,7 @@ test('В документации, каталоге и интерфейсе ме
             }
         }
     }
-    page('README.md', 'readme', catalog);
+    for (const item of catalog) page('tools/' + item.slug + '/README.md', 'readme', [item]);
     for (const [name, place, n] of docs) page(name, place, [catalog[n - 1]]);
     assert.equal(browser.length, catalog.length);
     for (const item of catalog) {
@@ -97,7 +107,7 @@ test('В документации, каталоге и интерфейсе ме
 });
 
 test('Переходы открываются вручную, без автозапросов и передачи адреса локального файла', () => {
-    assert.ok(!html.includes('article-link'));
+    assert.doesNotMatch(html, /article-link|анонсу с датой/);
     assert.match(html, /connect-src 'none'/);
     assert.equal((html.match(/target="_blank" rel="noopener noreferrer"/g) ?? []).length, 2);
     assert.doesNotMatch(html, /\b(?:fetch\s*\(|XMLHttpRequest|WebSocket|sendBeacon\s*\(|window\.open\s*\()/);

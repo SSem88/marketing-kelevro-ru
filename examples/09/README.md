@@ -37,6 +37,6 @@
 - [Инструмент «Расходы вне зоны обслуживания»](https://kelevro.ru/instrumenty/zayavki-iz-chuzhih-gorodov?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=09_example_tool)
 - [Проверить географию рекламы](https://kelevro.ru/uslugi/reklama/kontekstnaya-reklama?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=09_example_service) · Настройка контекстной рекламы
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/zayavki-iz-chuzhih-gorodov/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

@@ -42,6 +42,6 @@
 - [Инструмент «Проверка воронки продаж»](https://kelevro.ru/instrumenty/voronka-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=04_example_tool)
 - [Проверить воронку](https://kelevro.ru/uslugi/otdely-prodazh/audit-otdela-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=04_example_service) · Аудит отдела продаж
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/voronka-prodazh/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

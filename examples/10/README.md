@@ -42,6 +42,6 @@
 - [Инструмент «Окупаемость CRM»](https://kelevro.ru/instrumenty/okupaemost-crm?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=10_example_tool)
 - [Оценить внедрение CRM](https://kelevro.ru/uslugi/crm-i-avtomatizaciya/vnedrenie-crm?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=10_example_service) · Внедрение CRM
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/okupaemost-crm/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

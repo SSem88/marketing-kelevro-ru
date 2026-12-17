@@ -40,6 +40,6 @@
 - [Инструмент «Допустимая цена заявки»](https://kelevro.ru/instrumenty/stoimost-zayavki?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=01_example_tool)
 - [Проверить цену заявки](https://kelevro.ru/uslugi/reklama/kontekstnaya-reklama?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=01_example_service) · Настройка контекстной рекламы
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/stoimost-zayavki/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

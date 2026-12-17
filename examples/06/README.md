@@ -40,6 +40,6 @@
 - [Инструмент «Бюджет от плана продаж»](https://kelevro.ru/instrumenty/byudzhet-ot-plana-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=06_example_tool)
 - [Сверить план и бюджет](https://kelevro.ru/uslugi/strategiya-i-audit/marketingovaya-strategiya?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=06_example_service) · Маркетинговая стратегия
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/byudzhet-ot-plana-prodazh/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)

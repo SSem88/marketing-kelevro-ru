@@ -5,6 +5,7 @@
 ## Структура
 
 - `catalog.json` связывает номер, короткое название и путь к учебному набору. В `plannedUrl` и `serviceUrl` указаны адреса инструмента и услуги. Поля `title`, `text` и `cta` задают пояснение и текст ссылки на услугу. Для автономной страницы сборщик ставит отдельную метку `browser`.
+- В `tools/<slug>/README.md` находятся описание инструмента, учебный пример и ссылки. Скрипт `scripts/sync_articles.py` добавляет статью, когда каталог сайта, страница инструмента и опубликованный материал ссылаются друг на друга. Он работает отдельно от локальных расчётов.
 - `engine/index.mjs` содержит общий интерфейс расчёта, а `engine/input.mjs` отвечает за проверку чисел, таблиц и безопасное представление значений в CSV.
 - `calculate.mjs` принимает номер или короткое название на входе. Используйте `--help` для подсказки.
 - `web/` содержит интерфейс и сборщик. Файл `marketing-kelevro-ru.html` создаётся автоматически. Прямые правки в нём пропадут при следующей сборке.
@@ -38,4 +39,4 @@ node calculate.mjs 22 examples/22/input.json --csv
 - [Инструмент «Допустимая цена заявки»](https://kelevro.ru/instrumenty/stoimost-zayavki?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=01_contributing_tool)
 - [Проверить цену заявки](https://kelevro.ru/uslugi/reklama/kontekstnaya-reklama?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=01_contributing_service) · Настройка контекстной рекламы
 
-[Все 26 инструментов и услуги](README.md#routes)
+[Страница инструмента](tools/stoimost-zayavki/README.md) · [Все 26 инструментов](README.md#routes)

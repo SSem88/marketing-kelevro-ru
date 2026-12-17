@@ -47,4 +47,4 @@ node calculate.mjs 25 examples/25/input.json --csv
 - [Скорость ответа клиентам](https://kelevro.ru/instrumenty/srok-pervogo-otveta?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=25_example_tool)
 - [Обсудить задержки первого ответа](https://kelevro.ru/uslugi/otdely-prodazh/audit-otdela-prodazh?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=25_example_service) · Аудит отдела продаж
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/srok-pervogo-otveta/README.md) · [Все 26 инструментов](../../README.md#routes)

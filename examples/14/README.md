@@ -44,6 +44,6 @@
 - [Инструмент «Окупаемость автоматизации»](https://kelevro.ru/instrumenty/okupaemost-avtomatizacii?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=14_example_tool)
 - [Оценить автоматизацию](https://kelevro.ru/uslugi/ii/ii-avtomatizaciya?utm_source=github&utm_medium=referral&utm_campaign=tools_launch&utm_content=14_example_service) · ИИ-автоматизация
 
-[Все 26 инструментов и услуги](../../README.md#routes)
+[Страница инструмента](../../tools/okupaemost-avtomatizacii/README.md) · [Все 26 инструментов](../../README.md#routes)
 
 [Автономная версия](../../marketing-kelevro-ru.html)
