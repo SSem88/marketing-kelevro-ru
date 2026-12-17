@@ -1,0 +1,6 @@
+{
+  "site": "D01\nD02\nD03\nD04\nD05",
+  "crm": "D01\nD02\nD02\nD04\nD05",
+  "none": false,
+  "allowFirstId": false
+}

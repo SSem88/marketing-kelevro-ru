@@ -1,0 +1,8 @@
+{
+  "calls": 100,
+  "returned": 50,
+  "coverage": 80,
+  "low": 2.5,
+  "high": 5,
+  "margin": 38000
+}

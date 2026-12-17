@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="228" viewBox="0 0 1200 228" role="img" aria-labelledby="title desc">
+  <title id="title">КЕЛЕВРО</title>
+  <desc id="desc">26 инструментов для маркетинга и продаж. Практические примеры для 30 отраслей.</desc>
+  <rect width="1200" height="228" rx="26" fill="#101d38"/>
+  <path fill="#215eff" d="M70 96h37l-18 36H52zm65-27h37l-46 91H89z"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#fff">
+    <text x="186" y="133" font-size="55" letter-spacing="1">КЕЛЕВРО</text>
+    <text x="553" y="116" font-size="88">26</text>
+    <text x="825" y="116" font-size="88">30</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="35" fill="#cddfff">
+    <text x="555" y="165">инструментов</text>
+    <text x="827" y="165">отраслей</text>
+  </g>
+  <path stroke="#344665" stroke-width="2" d="M497 52v124"/>
+  <path fill="#244586" d="M1002 228l14-74h31l-14 74z"/>
+  <path fill="#305bcb" d="M1045 228l22-118h31l-22 118z"/>
+  <path fill="#326dff" d="M1088 228l31-165h31l-31 165z"/>
+  <path fill="#80adff" d="M1131 228l41-219a26 26 0 0 1 26 24l-36 195z"/>
+  <circle cx="1057" cy="62" r="11" fill="#ff8a22"/>
+</svg>

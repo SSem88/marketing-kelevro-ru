@@ -1,0 +1,18 @@
+{
+  "headline": "Доля уникальных ID сайта без совпадения в CRM, %",
+  "value": 20,
+  "uniqueSite": 5,
+  "matched": 4,
+  "missing": [
+    "E05"
+  ],
+  "extra": [],
+  "duplicates": 1,
+  "siteRepeats": [],
+  "crmRepeats": [
+    [
+      "E02",
+      2
+    ]
+  ]
+}

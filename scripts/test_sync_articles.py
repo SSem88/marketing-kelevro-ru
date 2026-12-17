@@ -18,7 +18,13 @@ class PublicLinks(unittest.TestCase):
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name).resolve()
-        item = {"plannedUrl": SITE + ROUTE, "slug": "demo", "n": 2}
+        item = {"plannedUrl": SITE + ROUTE, "slug": "demo", "n": 2, "name": "Пример",
+                "service": "Услуга", "serviceUrl": SITE + "/uslugi/demo"}
+        self.home = self.root / "README.md"
+        self.home.write_text("<!-- articles-start -->\n<!-- articles-end -->", encoding="utf-8")
+        self.industry = self.root / "industries" / "sample" / "README.md"
+        self.industry.parent.mkdir(parents=True)
+        self.industry.write_text("utm_content=02_readme_tool&utm_term=sample\n" + SECTION, encoding="utf-8")
         (self.root / "catalog.json").write_text(json.dumps([item]), encoding="utf-8")
         self.file = self.root / "tools" / "demo" / "README.md"
         self.file.parent.mkdir(parents=True)
@@ -34,11 +40,26 @@ class PublicLinks(unittest.TestCase):
         return collect(self.root, self.pages.__getitem__)
 
     def test_one_verified_link_and_no_repeat(self):
-        body = self.changes()[self.file]
+        updates = self.changes()
+        self.assertEqual(set(updates), {self.file, self.home, self.industry})
+        self.assertIn(SITE + POST, updates[self.home])
+        self.assertIn("_article&utm_term=sample)", updates[self.industry])
+        body = updates[self.file]
         self.assertEqual(body.count(SITE + POST), 1)
         self.assertIn("[Пример с utm_source]", body)
-        self.file.write_text(body, encoding="utf-8")
+        for path, text in updates.items():
+            path.write_text(text, encoding="utf-8")
         self.assertEqual(self.changes(), {})
+
+    def test_broken_home_marker_prevents_partial_update(self):
+        self.home.write_text("", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            self.changes()
+        self.assertEqual(self.file.read_text("utf-8"), SECTION)
+
+    def test_unrelated_industry_is_not_modified(self):
+        self.industry.write_text("utm_content=03_readme_tool&utm_term=sample\n" + SECTION, encoding="utf-8")
+        self.assertNotIn(self.industry, self.changes())
 
     def test_no_public_listing(self):
         self.pages["/instrumenty"] = page("/instrumenty", self.entry)

@@ -1,0 +1,8 @@
+{
+  "spend": 90000,
+  "booked": 100,
+  "cancelled": 10,
+  "pending": 8,
+  "absent": 7,
+  "repeat": 15
+}

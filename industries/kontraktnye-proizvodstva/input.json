@@ -1,0 +1,11 @@
+{
+  "volume": 300,
+  "manual": 12,
+  "review": 3,
+  "error": 10,
+  "fix": 10,
+  "rate": 1200,
+  "real": 50,
+  "monthly": 9000,
+  "setup": 90000
+}

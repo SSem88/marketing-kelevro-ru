@@ -32,6 +32,7 @@ class Page(HTMLParser):
         self.heading = False
         self.links = set()
         self.reading = set()
+        self.description = ""
         self.articles = set()
         self.grid = 0
         self.feed(body)
@@ -46,6 +47,8 @@ class Page(HTMLParser):
             self.canonical.append(a.get("href"))
         if tag == "meta" and (a.get("name") or "").lower() == "robots":
             self.noindex |= bool(re.search(r"\b(noindex|none)\b", a.get("content", ""), re.I))
+        if tag == "meta" and (a.get("name") or "").lower() == "description":
+            self.description = clean(a.get("content") or "")
         if tag == "h1":
             self.headings.append("")
             self.heading = True
@@ -99,6 +102,32 @@ def article_block(post, title, number):
     return f"## Статья по теме\n\n[{label}]({target})\n\n"
 
 
+def add_references(root, changes, item, article, block):
+    # The only source for this link is the verified pair of public pages.
+    marker = "<!-- articles-start -->"
+    home = root / "README.md"
+    require(home.resolve() == home)
+    text = changes[home] if home in changes else home.read_text("utf-8")
+    require(text.count(marker) == 1 and text.count("<!-- articles-end -->") == 1)
+    link = block.splitlines()[2]
+    require(link not in text)
+    intro = article.description
+    if not 25 <= len(intro) <= 320 or re.search(r"[@<>\[\]\\*#|\x60]|://", intro):
+        intro = "Проверьте расчёт на своём примере с помощью инструмента «" + item["name"] + "»."
+    method = f'[{item["name"]}](tools/{item["slug"]}/README.md)'
+    service = item["serviceUrl"].replace("_catalog_", "_readme_")
+    entry = f'**{link}**\n\n{intro}\n\n{method} · [{item["service"]}]({service})\n\n---\n'
+    changes[home] = text.replace(marker, marker + "\n" + entry)
+    for path in sorted((root / "industries").glob("*/README.md")):
+        require(path.resolve() == path and re.fullmatch("[a-z0-9-]+", path.parent.name))
+        body = path.read_text("utf-8")
+        if f'utm_content={item["n"]:02}_readme_tool&utm_term=' not in body:
+            continue
+        require(path not in changes and body.count(SECTION) == 1 and "## Статья по теме" not in body)
+        local_link = link[:-1] + "&utm_term=" + path.parent.name + ")"
+        changes[path] = body.replace(SECTION, block.replace(link, local_link) + SECTION)
+
+
 def collect(root, get):
     tools = {}
     existing = set()
@@ -112,7 +141,7 @@ def collect(root, get):
         posts = re.findall(re.escape(SITE) + r"(/blog/[a-z0-9-]+)\?", text)
         require(len(posts) <= 1 and not existing.intersection(posts))
         existing.update(posts)
-        tools[route] = (page, text, item["n"], posts)
+        tools[route] = (page, text, item, posts)
     index = get("/instrumenty")
     require(set(tools) <= index.links and existing <= index.articles)
     changes = {}
@@ -120,10 +149,11 @@ def collect(root, get):
         article = get(post)
         matches = [key for key in sorted(article.links & tools.keys()) if get(key).reading == {post}]
         require(len(matches) == 1)
-        page, text, number, previous = tools[matches[0]]
+        page, text, item, previous = tools[matches[0]]
         require(not previous and page not in changes)
-        block = article_block(post, article.headings[0], number)
+        block = article_block(post, article.headings[0], item["n"])
         changes[page] = text.replace(SECTION, block + SECTION)
+        add_references(root, changes, item, article, block)
     return changes
 
 
